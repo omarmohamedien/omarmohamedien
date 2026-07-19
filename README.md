@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Omar Mohamedien
 
-<!--
-**omarmohamedien/omarmohamedien** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**16 y/o self-taught builder from Damietta, Egypt.**
+I build AI-assisted apps, tools, and digital products — learning everything on my own.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Build
+
+- **Living Memory** — a personal memory app
+- **Flossy (فلوسي)** — a personal finance tracker
+- **Chrome Extension** — Instagram analytics tool
+- **AI Agent Skills** — custom skills for AI agents
+- **Internship Skill** — AI tool to apply for opportunities
+
+---
+
+## Tools & Skills
+
+`Android Studio` `Git` `GitHub` `Room Database`
+`MVVM` `Repository Pattern` `Chrome Extensions`
+`Prompt Engineering` `AI Agents` `System Prompts`
+`ChatGPT` `Claude` `Perplexity` `Kimi`
+
+---
+
+## Currently
+
+- Building real products with AI assistance
+- Learning English (B1 -> B2)
+- Applied for SCI Switzerland volunteer camp (Sept 2026)
+- Open to: Open Source contributions, volunteer roles, collaborations
+
+---
+
+## Contact
+
+- Email: omarmohmedien@gmail.com
+- Location: Damietta, Egypt
