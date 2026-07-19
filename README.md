@@ -1,39 +1,45 @@
-# Hi, I'm Omar Mohamedien
+# Hi, I'm Omar Mohamedien 👋
 
 **16 y/o self-taught builder from Damietta, Egypt.**
-I build AI-assisted apps, tools, and digital products — learning everything on my own.
+I build AI-assisted apps, tools, and real digital products — learning everything through doing.
 
 ---
 
-## What I Build
+## 🚀 What I'm Building
 
-- **Living Memory** — a personal memory app
-- **Flossy (فلوسي)** — a personal finance tracker
-- **Chrome Extension** — Instagram analytics tool
-- **AI Agent Skills** — custom skills for AI agents
-- **Internship Skill** — AI tool to apply for opportunities
-
----
-
-## Tools & Skills
-
-`Android Studio` `Git` `GitHub` `Room Database`
-`MVVM` `Repository Pattern` `Chrome Extensions`
-`Prompt Engineering` `AI Agents` `System Prompts`
-`ChatGPT` `Claude` `Perplexity` `Kimi`
+| Project | What it does |
+|---|---|
+| **Living Memory** | Personal AI-powered memory & note app |
+| **Flossy (فلوسي)** | Personal finance tracker for daily expenses |
+| **Chrome Extension** | Instagram analytics tool for creators |
+| **AI Agent Skills** | Custom skills & system prompts for AI agents |
+| **Internship Skill** | AI tool that helps apply for internship opportunities |
 
 ---
 
-## Currently
+## 🛠️ Tools & Skills
 
-- Building real products with AI assistance
-- Learning English (B1 -> B2)
-- Applied for SCI Switzerland volunteer camp (Sept 2026)
-- Open to: Open Source contributions, volunteer roles, collaborations
+**Mobile & Dev**
+`Android Studio` `Java` `Room Database` `MVVM` `Repository Pattern` `Git` `GitHub`
+
+**AI & Automation**
+`Prompt Engineering` `AI Agents` `System Prompts` `Chrome Extensions`
+
+**AI Tools I Use**
+`ChatGPT` `Claude` `Perplexity` `Kimi` `Gemini`
 
 ---
 
-## Contact
+## 📌 Currently
 
-- Email: omarmohmedien@gmail.com
-- Location: Damietta, Egypt
+- 🔨 Building real AI-assisted products from scratch
+- 📖 Improving my English (B1 → B2)
+- 🌍 Applied for **SCI Switzerland Volunteer Camp** (Sept 2026)
+- 🤝 Open to: collaborations, open source contributions, volunteer roles, and internships
+
+---
+
+## 📫 Contact
+
+- 📧 Email: [omarmohmedien@gmail.com](mailto:omarmohmedien@gmail.com)
+- 📍 Location: Damietta, Egypt
