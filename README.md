@@ -1,6 +1,5 @@
 # Hi, I'm Omar Mohamedien 👋
 
-**16 y/o self-taught builder from Damietta, Egypt.**
 I build AI-assisted apps, tools, and real digital products — learning everything through doing.
 
 ---
